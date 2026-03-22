@@ -1,0 +1,36 @@
+body {
+    background-color: #e6ff03;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    padding: 20px;
+    animation: color-change 1s infinite;
+}
+
+.card {
+  background-color: #ffffff;        /* белый фон */
+  border-radius: 15px;              /* скругление углов */
+  padding: 20px;                    /* внутренние отступы */
+  margin-bottom: 20px;              /* отступ между карточками */
+  box-shadow: 0 10px 8px rgba(0, 0, 0, 0.1); /* мягкая тень */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* плавность при наведении */
+  animation: color-change 3s infinite;
+  
+}
+
+.container {
+    max-width: 2000px;
+    margin: 0 auto; 
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+@keyframes color-change {
+  0%   { color: rgb(235, 238, 82); }
+  50%  { color: rgb(255, 11, 11); }
+  100% { color: rgb(0, 255, 76); }
+}
